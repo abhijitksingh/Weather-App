@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <main>
+        <div class="container">
+            <div class="search">
+                <input type="text" placeholder="Enter a city name" autocomplete="off" spellcheck="false">
+                <button id="searchButton"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+            <div class="result-box">
+                <!-- <ul>
+                    <li>New Delhi</li>
+                    <li>Mumbai</li>
+                </ul> -->
+            </div>
+            <div>
+                <span class="msg-container">Please Enter Correct Country Name</span>
+            </div>
+            <div class="info">
+                <div class="weather">
+                <img class="weathericon" src="Image/clear.png">
+                <h1 class="temp">0°C</h1>
+                <h1 class="city"></h1>
+            </div>
+            <div class="details">
+                <div class="col">
+                    <img src="Image/humidity.png">
+                    <div>
+                        <p class="humidity">0%</p>
+                        <p>Humidity</p>
+                    </div>
+                </div>
+                <div class="col">
+                    <img src="Image/wind.png">
+                    <div>
+                        <p class="wind">0km/h</p>
+                        <p>Wind</p>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </main>
+    <script type="module" src="app.js"></script>
+</body>
+</html>

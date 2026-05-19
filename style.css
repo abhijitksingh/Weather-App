@@ -1,0 +1,138 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+html, body{
+    height: 100%;
+    width: 100%;
+}
+
+
+main{
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(#00a176 , #494370);
+}
+
+
+.container{
+    height: auto;
+    width: 60vmin;
+    background: linear-gradient(#00feba , #5b548a);
+    text-align: center;
+    border-radius: 3vmin;
+    color: white;
+    box-shadow: 0px 0px 20px rgb(0, 0, 0);
+}
+
+.search{
+    height: 10vmin;
+    display: flex;
+    align-items: center;
+    justify-content:space-around;
+    margin-top: 3vmin;
+    /* margin-bottom: 1vmin; */
+}
+
+.search input{
+    border: none;
+    outline: none;
+    height: 5.7vmin;
+    width: 40vmin;
+    padding: 1vmin 2vmin;
+    border-radius: 3vmin;
+    font-size: 2.35vmin;
+    margin-left: 5vmin;
+    background-color: #ebfffc;
+    color: #555;
+}
+
+#searchButton{
+    height: 5.7vmin;
+    width: 5.7vmin;
+    border: none;
+    border-radius: 50%;
+    margin-right: 5vmin;
+    cursor: pointer;
+}
+
+.result-box{
+    max-height: 15vmin;
+    height: auto;
+    width: 40vmin;
+    background-color: white;
+    color: black;
+    border-radius: 2vmin;
+    margin-left: 6vmin;
+    overflow-y: auto;
+}
+
+.result-box::-webkit-scrollbar {
+    display: none;
+}
+
+.result-box ul li:hover{
+    background-color: rgb(217, 230, 255);
+    border-radius: 2vmin;
+}
+
+.result-box ul li{
+    list-style: none;
+    cursor: pointer;
+    padding: 10px 5px;
+    font-size: 17px;
+}
+
+
+.msg-container{
+    font-size: 2.4vmin;
+    padding: 2vmin;
+    color: white;
+    display: none;
+}
+
+.info{
+    display: none;
+    padding-bottom: 5vmin;
+}
+
+.weather{
+    height: 35vmin;
+    margin-top: 10vmin;
+}
+
+.weather img{
+    height: 20vmin;
+    width: 20vmin;
+}
+
+.temp{
+    font-size: 6.3vmin;
+    margin-top: 2vmin;
+}
+
+.city{
+    font-size: 4.7vmin;
+}
+
+.details{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 7vmin;
+    margin-top: 10vmin;
+}
+
+.col{
+    display: flex;
+}
+
+.col img{
+    height: 5vmin;
+    width: 7vmin;
+}
